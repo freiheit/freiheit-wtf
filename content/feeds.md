@@ -2,7 +2,7 @@
 title = 'Feeds'
 menus = 'main'
 tags = ["feeds", "rss", "atom"]
-keywords = ["Feeds", "Atom", "RSS", "Syndication"]
+keywords = ["feeds", "Atom", "RSS", "Syndication"]
 date = '2026-03-21T18:47:12-07:00'
 description = 'Feeds'
 author = "freiheit"
