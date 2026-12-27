@@ -4,7 +4,7 @@ description: "Adventures with Home Assistant"
 date: 2026-10-30T22:00:00.000Z
 preview: ""
 draft: true
-tags: [home-assistant, home-automation, automation, home, home-ownership]
+tags: [home-hssistant, home-automation, automation, home, home-ownership]
 categories: []
 ---
 
