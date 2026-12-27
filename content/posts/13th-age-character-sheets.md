@@ -23,7 +23,7 @@ not actually D&D
 13th Age's two designers were the lead designers of D&D 3rd edition and D&D
 4th edition.
 
-I think their key deisgn ideas were around speeding up combat (approximate
+I think their key design ideas were around speeding up combat (approximate
 distances, not a grid), making the skills more flexible (backgrounds),
 giving some narrative/story options, and giving GMs some tools to build a
 narrative with (icons). I definitely recommend checking it out as an option
