@@ -2,8 +2,8 @@
 date = '2026-12-26T17:30:00-08:00'
 draft = false
 title = 'Thing I did: GSheets 13th Age 2E Character Sheets'
-tags = ['13th-age', 'ttrpg', 'gaming', 'google-sheets']
-keywords = ['13th age', '13th age 2e', 'character sheet', 'google sheets', 'ttrpg', 'pregens']
+tags = ['13th-age', 'TTRPG', 'gaming', 'google-sheets']
+keywords = ['13th Age', '13th Age 2E', '13th Age Second Edition', 'character sheet', 'google sheets', 'TTRPG', 'pregens']
 description = "A free Google Sheets character sheet for 13th Age 2nd Edition, plus 30 ready-to-play characters."
 author = 'freiheit'
 readingTime = true
