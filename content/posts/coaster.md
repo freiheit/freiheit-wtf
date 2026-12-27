@@ -1,6 +1,6 @@
 +++
 title = "Coaster"
-tags = ["", ""]
+tags = ["crochet", "crafting", 'yarn', 'fiber arts', 'chicken', 'coaster']
 keywords = ['Coaster']
 description = 'Coaster'
 date = "2026-09-30T22:42:05-07:00"
