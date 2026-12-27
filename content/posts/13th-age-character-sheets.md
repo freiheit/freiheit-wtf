@@ -7,6 +7,7 @@ keywords = ['13th age', '13th age 2e', 'character sheet', 'google sheets', 'ttrp
 description = "A free Google Sheets character sheet for 13th Age 2nd Edition, plus 30 ready-to-play characters."
 author = 'freiheit'
 readingTime = true
+Toc = true
 +++
 
 ## What & Why?
