@@ -6,7 +6,7 @@ enableEmoji = true
 enableGitInfo = true
 enableRobotsTXT = true
 
-languageCode = 'en-us'
+locale = 'en-us'
 
 pagination.pagerSize = 5
 
