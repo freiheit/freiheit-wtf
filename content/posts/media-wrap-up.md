@@ -498,6 +498,7 @@ Toc = true
     - Pink Rover
     - Pink Panther
   - [BIMBOCORE VOL. 2](https://tidal.com/album/256275618)
+    - Barbie & Ken
 - Top tracks:
   - 18+
 
@@ -507,6 +508,7 @@ Toc = true
 - Top tracks:
   - Dead Men Don't Rape
   - I Wish A Bitch Would
+  - I Don't Listen To You
   - WITCH (with ALT BLK ERA)
 
 ### Ashnikko
@@ -515,6 +517,10 @@ Toc = true
 - Top albums:
   - [WEEDKILLER](https://tidal.com/album/310344200)
     - You Make Me Sick!
+    - Cheerleader
+- Top tracks:
+  - Invitation (with Kodie Shane)
+  - Slumber Party (with Princess Nokia)
 
 ### ZAND
 
@@ -530,12 +536,14 @@ Toc = true
 - <https://tidal.com/artist/chrissy-chlapecka/23283119>
 - Top tracks:
   - I'm So Hot
+  - Alpha
 
 ### KiNG MALA
 
 - <https://tidal.com/artist/king-mala/17141034>
 - Top tracks:
   - cult leader
+  - she calls me daddy
 
 ### Vana
 
@@ -548,12 +556,15 @@ Toc = true
 - <https://tidal.com/artist/sophie-hunter/4019659>
 - Top tracks:
   - CVNT
+  - fight!
 
 ### Lil Mariko
 
 - <https://tidal.com/artist/lil-mariko/17723420>
 - Top albums:
   - [Lil Mariko](https://tidal.com/album/449265359)
+    - Don't Touch
+    - Hi, I'm A Slut
 - Top tracks:
   - SIMP (with Full Tac and Rico Nasty)
 
@@ -575,20 +586,27 @@ Toc = true
 - <https://tidal.com/artist/kim-petras/8979025>
 - Top albums:
   - [Slut Pop](https://tidal.com/album/215278311)
+    - Treat Me Like A Slut
+    - XXX
 
 ### Banshee
 
 - <https://tidal.com/artist/banshee/84513378>
 - Top albums:
   - [FAIRY PHONK](https://tidal.com/album/254721742)
+    - KILL ALL PREDATORS (feat. Zand)
 
 ### FKA Rayne
 
 - <https://tidal.com/artist/fka-rayne/29567548>
+- Top tracks:
+  - WOOF
 
 ### GIRLI
 
 - <https://tidal.com/artist/girli/7729206>
+- Top tracks:
+  - More Than a Friend
 
 ### DeathbyRomy
 
@@ -602,14 +620,20 @@ Toc = true
 - <https://tidal.com/artist/dezi/30478528>
 - Top tracks:
   - Venus in Gemini
+  - Witch Hunt (with Chandler Leighton)
 
 ### Slayyyter
 
 - <https://tidal.com/artist/slayyyter/10203583>
+- Top tracks:
+  - HATEFUCK (with Pussy Riot)
+  - Daddy AF
 
 ### Baybe
 
 - <https://tidal.com/artist/baybe/6468090>
+- Top tracks:
+  - Father, Son, Holy Ghost
 
 ### Charli xcx
 
