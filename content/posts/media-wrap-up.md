@@ -30,8 +30,6 @@ Toc = true
 
 ### [PRAGMATA](https://store.steampowered.com/app/3357650/)
 
-### [CONTROL Resonant](https://store.steampowered.com/app/3669870/)
-
 ### [Kingdom Come: Deliverance II](https://store.steampowered.com/app/1771300/)
 
 ### [Clair Obscur: Expedition 33](https://store.steampowered.com/app/1903340/)
@@ -45,6 +43,8 @@ Toc = true
 ### [World of Warships: Legends](https://store.steampowered.com/app/2964090/)
 
 ### [Killer Queen Black](https://store.steampowered.com/app/663670/)
+
+### [CONTROL Resonant](https://store.steampowered.com/app/3669870/)
 
 ## Movies
 
@@ -96,183 +96,323 @@ Toc = true
 
 ### [Bluey Minisodes](https://www.imdb.com/title/tt32328599/)
 
+- Season 1
 - Stopped at S01E13
 
 ### [Tomb Raider: The Legend of Lara Croft](https://www.imdb.com/title/tt13930822/)
 
+- Season 2
 - Stopped at S02E01
 
 ### [The Copenhagen Test](https://www.imdb.com/title/tt31314791/)
 
+- Season 1 (only E05–E08 in 2026)
+
 ### [Percy Jackson and the Olympians](https://www.imdb.com/title/tt12324366/)
 
+- Season 2 (only E05 in 2026)
 - Stopped at S02E05
 
 ### [Talamasca: The Secret Order](https://www.imdb.com/title/tt32596156/)
 
+- Season 1 (only E04–E05 in 2026)
+
 ### [Task](https://www.imdb.com/title/tt28013708/)
+
+- Season 1 (only E02–E07 in 2026)
 
 ### [Bob's Burgers](https://www.imdb.com/title/tt1561755/)
 
+- Season 16 (only E10–E15 in 2026)
+
 ### [Fallout](https://www.imdb.com/title/tt12637874/)
+
+- Season 2 (only E04–E08 in 2026)
 
 ### [Sentenced to Be a Hero](https://www.imdb.com/title/tt32536168/)
 
+- Season 1
+
 ### [The Pitt](https://www.imdb.com/title/tt31938062/)
+
+- Season 2
 
 ### [Robin Hood](https://www.imdb.com/title/tt33484460/)
 
+- Season 1 (only E02 in 2026)
 - Stopped at S01E02
 
 ### [WondLa](https://www.imdb.com/title/tt14076044/)
 
+- Seasons 1–3
+
 ### [Star Trek: Starfleet Academy](https://www.imdb.com/title/tt8622160/)
+
+- Season 1
 
 ### [Frieren: Beyond Journey's End](https://www.imdb.com/title/tt22248376/)
 
+- Season 2
+
 ### [A Knight of the Seven Kingdoms](https://www.imdb.com/title/tt27497448/)
+
+- Season 1
 
 ### [PONIES](https://www.imdb.com/title/tt33270420/)
 
+- Season 1
+
 ### [Steal](https://www.imdb.com/title/tt32499731/)
+
+- Season 1
 
 ### [The Pendragon Cycle: Rise of the Merlin](https://www.imdb.com/title/tt23734948/)
 
+- Season 1
 - Stopped at S01E01
 
 ### [The Daily Show](https://www.imdb.com/title/tt0115147/)
 
+- Season 31 (only E15 in 2026)
+
 ### [Wonder Man](https://www.imdb.com/title/tt21066182/)
+
+- Season 1
 
 ### [Last Week Tonight with John Oliver](https://www.imdb.com/title/tt3530232/)
 
+- Season 13 (only 24 of 30 episodes)
+
 ### [Paradise](https://www.imdb.com/title/tt27444205/)
+
+- Seasons 1–2
 
 ### [ONE PIECE](https://www.imdb.com/title/tt11737520/)
 
+- Season 2
+
 ### [Strip Law](https://www.imdb.com/title/tt37937030/)
 
+- Season 1
 - Stopped at S01E01
 
 ### [Firefly](https://www.imdb.com/title/tt0303461/)
 
+- Season 1 (only E04–E08 in 2026)
+
 ### [The Dinosaurs](https://www.imdb.com/title/tt32493765/)
+
+- Season 1
 
 ### [Invincible](https://www.imdb.com/title/tt6741278/)
 
+- Season 4
+
 ### [Rooster Fighter](https://www.imdb.com/title/tt33086804/)
 
+- Season 1
 - Stopped at S01E01
 
 ### [For All Mankind](https://www.imdb.com/title/tt7772588/)
 
+- Season 5
+
 ### [Daredevil: Born Again](https://www.imdb.com/title/tt18923754/)
+
+- Season 2
 
 ### [The Beginning After the End](https://www.imdb.com/title/tt34119820/)
 
+- Season 2
+
 ### [Star Wars: Maul - Shadow Lord](https://www.imdb.com/title/tt36594331/)
+
+- Season 1
 
 ### [The Boys](https://www.imdb.com/title/tt1190634/)
 
+- Season 5
+
 ### [Euphoria](https://www.imdb.com/title/tt8772296/)
+
+- Seasons 1–3
 
 ### [Margo's Got Money Troubles](https://www.imdb.com/title/tt31137273/)
 
+- Season 1
+
 ### [Good Omens](https://www.imdb.com/title/tt1869454/)
+
+- Season 3
 
 ### [That Time I Got Reincarnated as a Slime](https://www.imdb.com/title/tt9054364/)
 
+- Seasons 1–4
+- 5 specials
+
 ### [Citadel](https://www.imdb.com/title/tt9794044/)
 
+- Season 2
 - Stopped at S02E02
 
 ### [Maximum Pleasure Guaranteed](https://www.imdb.com/title/tt35946742/)
 
+- Season 1
 - Stopped at S01E07
 
 ### [Star Trek: Deep Space Nine](https://www.imdb.com/title/tt0106145/)
 
+- Season 3 (only E13 in 2026)
+
 ### [Spider-Noir](https://www.imdb.com/title/tt30460310/)
+
+- Season 1
 
 ### [Star City](https://www.imdb.com/title/tt32140872/)
 
+- Season 1
+
 ### [Witch Hat Atelier](https://www.imdb.com/title/tt32550889/)
 
+- Season 1
 - Stopped at S01E01
 
 ### [House of the Dragon](https://www.imdb.com/title/tt11198330/)
 
+- Season 3
+
 ### [Avatar: The Last Airbender](https://www.imdb.com/title/tt9018736/)
+
+- Season 2
 
 ### [X-Men '97](https://www.imdb.com/title/tt16026746/)
 
+- Season 2
+
 ### [Silo](https://www.imdb.com/title/tt14688458/)
+
+- Season 3
 
 ### [Chainsmoker Cat](https://www.imdb.com/title/tt39551330/)
 
+- Season 1
 - Stopped at S01E04
 
 ### [The Ghost in the Shell](https://www.imdb.com/title/tt36517689/)
 
+- Season 1
+
 ### [Futurama](https://www.imdb.com/title/tt0149460/)
+
+- Season 11
 
 ### [Star Trek: Strange New Worlds](https://www.imdb.com/title/tt12327578/)
 
+- Season 4
+
 ### [Lucky](https://www.imdb.com/title/tt34866681/)
+
+- Season 1
 
 ### [Ted Lasso](https://www.imdb.com/title/tt10986410/)
 
+- Season 4
+
 ### [Stuart Fails to Save the Universe](https://www.imdb.com/title/tt27497393/)
+
+- Season 1
 
 ### [Lanterns](https://www.imdb.com/title/tt26545992/)
 
+- Season 1
+
 ### [Furious](https://www.imdb.com/title/tt36303968/)
+
+- Season 1
 
 ### [Kaiju No. 8](https://www.imdb.com/title/tt21975436/)
 
+- 4 specials
+
 ### [MobLand](https://www.imdb.com/title/tt31510819/)
+
+- Season 2
 
 ### [WAR](https://www.imdb.com/title/tt37972251/)
 
+- Season 1
 - Stopped at S01E01
 
 ### [My Adventures with Superman](https://www.imdb.com/title/tt14681924/)
 
+- Season 1 (only E03–E10 in 2026)
+- Seasons 2–3
+
 ### [Avatar: Seven Havens](https://www.imdb.com/title/tt35854736/)
+
+- Season 1
 
 ### [American Hostage](https://www.imdb.com/title/tt30051064/)
 
+- Season 1
+
 ### [Knights of Guinevere](https://www.imdb.com/title/tt35459966/)
+
+- Season 1 (only E02 in 2026)
 
 ### [Star Wars: Visions Presents - The Ninth Jedi](https://www.imdb.com/title/tt43337681/)
 
+- Season 1
+
 ### [Helluva Boss](https://www.imdb.com/title/tt10691770/)
+
+- Season 3
 
 ### [Tulsa King](https://www.imdb.com/title/tt16358384/)
 
+- Season 4
+
 ### [VisionQuest](https://www.imdb.com/title/tt23112594/)
 
+- Season 1
 - Stopped at S01E07
 
 ### [Cyberpunk: Edgerunners](https://www.imdb.com/title/tt12590266/)
 
+- Season 2
+
 ### [Dexter: Resurrection](https://www.imdb.com/title/tt33043892/)
 
+- Season 2
 - Stopped at S02E01
 
 ### [Bass X Machina](https://www.imdb.com/title/tt39957390/)
 
+- Season 1
+
 ### [The Lord of the Rings: The Rings of Power](https://www.imdb.com/title/tt7631058/)
+
+- Season 3
 
 ### [Blade Runner 2099](https://www.imdb.com/title/tt18224594/)
 
+- Season 1
+
 ### [Frisco King](https://www.imdb.com/title/tt37196475/)
+
+- Season 1 (only E01–E03 in 2026)
 
 ### [The Institute](https://www.imdb.com/title/tt10946316/)
 
+- Season 2
+
 ### [The Brilliant Healer's New Life in the Shadows](https://www.imdb.com/title/tt32524709/)
 
+- Season 1 (only E08 in 2026)
+
 ### [Blue Eye Samurai](https://www.imdb.com/title/tt13309742/)
+
+- Season 1 (only E02–E06 in 2026)
 
 ## Music
 
