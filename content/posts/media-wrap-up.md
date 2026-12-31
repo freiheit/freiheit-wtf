@@ -28,23 +28,23 @@ Toc = true
 
 ### [STAR WARS: Galactic Racer](https://store.steampowered.com/app/4078430/)
 
+### [PRAGMATA](https://store.steampowered.com/app/3357650/)
+
+### [CONTROL Resonant](https://store.steampowered.com/app/3669870/)
+
+### [Kingdom Come: Deliverance II](https://store.steampowered.com/app/1771300/)
+
 ### [Clair Obscur: Expedition 33](https://store.steampowered.com/app/1903340/)
 
+### [Divinity: Original Sin - Enhanced Edition](https://store.steampowered.com/app/373420/)
+
 ### [KAIJU NO. 8 THE GAME](https://store.steampowered.com/app/3393070/)
+
+### [Where Winds Meet](https://store.steampowered.com/app/3564740/)
 
 ### [World of Warships: Legends](https://store.steampowered.com/app/2964090/)
 
 ### [Killer Queen Black](https://store.steampowered.com/app/663670/)
-
-### [Where Winds Meet](https://store.steampowered.com/app/3564740/)
-
-### [PRAGMATA](https://store.steampowered.com/app/3357650/)
-
-### [Kingdom Come: Deliverance II](https://store.steampowered.com/app/1771300/)
-
-### [Divinity: Original Sin - Enhanced Edition](https://store.steampowered.com/app/373420/)
-
-### [CONTROL Resonant](https://store.steampowered.com/app/3669870/)
 
 ## Movies
 
