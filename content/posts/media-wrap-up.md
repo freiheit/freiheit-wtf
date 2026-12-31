@@ -2,7 +2,7 @@
 date = '2026-12-31T13:00:00-08:00'
 draft = true
 title = 'Media wrap-up'
-tags = ['books', 'games', 'movies', 'tv']
+tags = ['books', 'games', 'movies', 'tv', 'music']
 keywords = []
 description = ""
 author = 'freiheit'
@@ -401,3 +401,47 @@ Toc = true
 ### The Brilliant Healer's New Life in the Shadows
 
 - <https://www.imdb.com/title/tt32524709/>
+
+## Music
+
+### Scene Queen
+
+- <https://tidal.com/artist/scene-queen/24471014>
+- Top tracks:
+  - Pink Rover
+
+### ZAND
+
+- <https://tidal.com/artist/zand/9576359>
+- Top tracks:
+  - Slut Money
+  - Religion (with Shurk)
+  - Boys Like U
+
+### Delilah Bon
+
+- <https://tidal.com/artist/delilah-bon/19963293>
+
+### Ashnikko
+
+- <https://tidal.com/artist/ashnikko/6266364>
+
+### Lil Mariko
+
+- <https://tidal.com/artist/lil-mariko/17723420>
+
+### KiNG MALA
+
+- <https://tidal.com/artist/king-mala/17141034>
+- Top tracks:
+  - cult leader
+
+### Chrissy Chlapecka
+
+- <https://tidal.com/artist/chrissy-chlapecka/23283119>
+- Top tracks:
+  - I'm So Hot
+
+### Venus in Gemini, by DEZI
+
+- <https://tidal.com/album/venus-in-gemini/518420544>
