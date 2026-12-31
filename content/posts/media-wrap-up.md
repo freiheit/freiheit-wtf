@@ -501,15 +501,6 @@ Toc = true
 - Top tracks:
   - 18+
 
-### ZAND
-
-- <https://tidal.com/artist/zand/9576359>
-- Top tracks:
-  - Slut Money
-  - Religion (with Shurk)
-  - Boys Like U
-  - I Spit On Your Grave
-
 ### Delilah Bon
 
 - <https://tidal.com/artist/delilah-bon/19963293>
@@ -525,6 +516,39 @@ Toc = true
   - [WEEDKILLER](https://tidal.com/album/310344200)
     - You Make Me Sick!
 
+### ZAND
+
+- <https://tidal.com/artist/zand/9576359>
+- Top tracks:
+  - Slut Money
+  - Religion (with Shurk)
+  - Boys Like U
+  - I Spit On Your Grave
+
+### Chrissy Chlapecka
+
+- <https://tidal.com/artist/chrissy-chlapecka/23283119>
+- Top tracks:
+  - I'm So Hot
+
+### KiNG MALA
+
+- <https://tidal.com/artist/king-mala/17141034>
+- Top tracks:
+  - cult leader
+
+### Vana
+
+- <https://tidal.com/artist/vana/3894846>
+- Top tracks:
+  - BEG!
+
+### Sophie Hunter
+
+- <https://tidal.com/artist/sophie-hunter/4019659>
+- Top tracks:
+  - CVNT
+
 ### Lil Mariko
 
 - <https://tidal.com/artist/lil-mariko/17723420>
@@ -533,50 +557,60 @@ Toc = true
 - Top tracks:
   - SIMP (with Full Tac and Rico Nasty)
 
-### KiNG MALA
+### COBRAH
 
-- <https://tidal.com/artist/king-mala/17141034>
+- <https://tidal.com/artist/cobrah/5723004>
 - Top tracks:
-  - cult leader
+  - BRAND NEW BITCH
 
-### Chrissy Chlapecka
+### Poppy
 
-- <https://tidal.com/artist/chrissy-chlapecka/23283119>
+- <https://tidal.com/artist/poppy/9158616>
+- Top albums:
+  - [Am I A Girl?](https://tidal.com/album/97034811)
+    - Girls In Bikinis
+
+### Kim Petras
+
+- <https://tidal.com/artist/kim-petras/8979025>
+- Top albums:
+  - [Slut Pop](https://tidal.com/album/215278311)
+
+### Banshee
+
+- <https://tidal.com/artist/banshee/84513378>
+- Top albums:
+  - [FAIRY PHONK](https://tidal.com/album/254721742)
+
+### FKA Rayne
+
+- <https://tidal.com/artist/fka-rayne/29567548>
+
+### GIRLI
+
+- <https://tidal.com/artist/girli/7729206>
+
+### DeathbyRomy
+
+- <https://tidal.com/artist/deathbyromy/9005734>
+- Top albums:
+  - [Songs For My Funeral](https://tidal.com/album/194201927)
+    - I Feel Like A God
+
+### DEZI
+
+- <https://tidal.com/artist/dezi/30478528>
 - Top tracks:
-  - I'm So Hot
+  - Venus in Gemini
 
-### Slut Pop, by Kim Petras
+### Slayyyter
 
-- <https://tidal.com/album/215278311>
+- <https://tidal.com/artist/slayyyter/10203583>
 
-### Am I A Girl?, by Poppy
+### Baybe
 
-- <https://tidal.com/album/97034811>
-- Top tracks:
-  - Girls In Bikinis
+- <https://tidal.com/artist/baybe/6468090>
 
-### FAIRY PHONK, by Banshee
+### Charli xcx
 
-- <https://tidal.com/album/254721742>
-
-### Songs For My Funeral, by DeathbyRomy
-
-- <https://tidal.com/album/194201927>
-- Top tracks:
-  - I Feel Like A God
-
-### Venus in Gemini, by DEZI
-
-- <https://tidal.com/album/518420544>
-
-### CVNT, by Sophie Hunter
-
-- <https://tidal.com/album/346757898>
-
-### BRAND NEW BITCH, by COBRAH
-
-- <https://tidal.com/album/424901856>
-
-### BEG!, by Vana
-
-- <https://tidal.com/album/349557664>
+- <https://tidal.com/artist/charli-xcx/4542094>
