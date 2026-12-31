@@ -493,9 +493,12 @@ Toc = true
 ### Scene Queen
 
 - <https://tidal.com/artist/scene-queen/24471014>
+- Top albums:
+  - [Bimbocore](https://tidal.com/album/224526060)
+    - Pink Rover
+    - Pink Panther
+  - [BIMBOCORE VOL. 2](https://tidal.com/album/256275618)
 - Top tracks:
-  - Pink Rover
-  - Pink Panther
   - 18+
 
 ### ZAND
@@ -518,12 +521,15 @@ Toc = true
 ### Ashnikko
 
 - <https://tidal.com/artist/ashnikko/6266364>
-- Top tracks:
-  - You Make Me Sick!
+- Top albums:
+  - [WEEDKILLER](https://tidal.com/album/310344200)
+    - You Make Me Sick!
 
 ### Lil Mariko
 
 - <https://tidal.com/artist/lil-mariko/17723420>
+- Top albums:
+  - [Lil Mariko](https://tidal.com/album/449265359)
 - Top tracks:
   - SIMP (with Full Tac and Rico Nasty)
 
@@ -539,9 +545,25 @@ Toc = true
 - Top tracks:
   - I'm So Hot
 
-### I Feel Like A God, by DeathbyRomy
+### Slut Pop, by Kim Petras
+
+- <https://tidal.com/album/215278311>
+
+### Am I A Girl?, by Poppy
+
+- <https://tidal.com/album/97034811>
+- Top tracks:
+  - Girls In Bikinis
+
+### FAIRY PHONK, by Banshee
+
+- <https://tidal.com/album/254721742>
+
+### Songs For My Funeral, by DeathbyRomy
 
 - <https://tidal.com/album/194201927>
+- Top tracks:
+  - I Feel Like A God
 
 ### Venus in Gemini, by DEZI
 
@@ -550,10 +572,6 @@ Toc = true
 ### CVNT, by Sophie Hunter
 
 - <https://tidal.com/album/346757898>
-
-### Girls In Bikinis, by Poppy
-
-- <https://tidal.com/album/97034811>
 
 ### BRAND NEW BITCH, by COBRAH
 
