@@ -12,487 +12,274 @@ Toc = true
 
 ## Books
 
-### Platform Decay, by Martha Wells
-
-- <https://www.marthawells.com/murderbot.htm>
+### [Platform Decay, by Martha Wells](https://www.marthawells.com/murderbot.htm)
 
 ## Games
 
-### World of Warships
+### [World of Warships](https://store.steampowered.com/app/552990/)
 
-- <https://store.steampowered.com/app/552990/>
+### [Baldur's Gate 3](https://store.steampowered.com/app/1086940/)
 
-### Baldur's Gate 3
+### [DOOM: The Dark Ages](https://store.steampowered.com/app/3017860/)
 
-- <https://store.steampowered.com/app/1086940/>
+### [STAR WARS Zero Company](https://store.steampowered.com/app/2075800/)
 
-### DOOM: The Dark Ages
+### [The Alters](https://store.steampowered.com/app/1601570/)
 
-- <https://store.steampowered.com/app/3017860/>
+### [STAR WARS: Galactic Racer](https://store.steampowered.com/app/4078430/)
 
-### STAR WARS Zero Company
+### [Clair Obscur: Expedition 33](https://store.steampowered.com/app/1903340/)
 
-- <https://store.steampowered.com/app/2075800/>
+### [KAIJU NO. 8 THE GAME](https://store.steampowered.com/app/3393070/)
 
-### The Alters
+### [World of Warships: Legends](https://store.steampowered.com/app/2964090/)
 
-- <https://store.steampowered.com/app/1601570/>
+### [Killer Queen Black](https://store.steampowered.com/app/663670/)
 
-### STAR WARS: Galactic Racer
+### [Where Winds Meet](https://store.steampowered.com/app/3564740/)
 
-- <https://store.steampowered.com/app/4078430/>
+### [PRAGMATA](https://store.steampowered.com/app/3357650/)
 
-### Clair Obscur: Expedition 33
+### [Kingdom Come: Deliverance II](https://store.steampowered.com/app/1771300/)
 
-- <https://store.steampowered.com/app/1903340/>
+### [Divinity: Original Sin - Enhanced Edition](https://store.steampowered.com/app/373420/)
 
-### KAIJU NO. 8 THE GAME
-
-- <https://store.steampowered.com/app/3393070/>
-
-### World of Warships: Legends
-
-- <https://store.steampowered.com/app/2964090/>
-
-### Killer Queen Black
-
-- <https://store.steampowered.com/app/663670/>
-
-### Where Winds Meet
-
-- <https://store.steampowered.com/app/3564740/>
-
-### PRAGMATA
-
-- <https://store.steampowered.com/app/3357650/>
-
-### Kingdom Come: Deliverance II
-
-- <https://store.steampowered.com/app/1771300/>
-
-### Divinity: Original Sin - Enhanced Edition
-
-- <https://store.steampowered.com/app/373420/>
-
-### CONTROL Resonant
-
-- <https://store.steampowered.com/app/3669870/>
+### [CONTROL Resonant](https://store.steampowered.com/app/3669870/)
 
 ## Movies
 
-### Wicked: For Good
+### [Wicked: For Good](https://www.imdb.com/title/tt19847976/)
 
-- <https://www.imdb.com/title/tt19847976/>
+### [Predator: Badlands](https://www.imdb.com/title/tt31227572/)
 
-### Predator: Badlands
+### [Worldbreaker](https://www.imdb.com/title/tt14264694/)
 
-- <https://www.imdb.com/title/tt31227572/>
+### [The Muppet Show](https://www.imdb.com/title/tt37969426/)
 
-### Worldbreaker
+### [Serenity](https://www.imdb.com/title/tt0379786/)
 
-- <https://www.imdb.com/title/tt14264694/>
+### [Project Hail Mary](https://www.imdb.com/title/tt12042730/)
 
-### The Muppet Show
+### [Avatar: Fire and Ash](https://www.imdb.com/title/tt1757678/)
 
-- <https://www.imdb.com/title/tt37969426/>
+### [Protector](https://www.imdb.com/title/tt34471850/)
 
-### Serenity
+### [Zootopia 2](https://www.imdb.com/title/tt26443597/)
 
-- <https://www.imdb.com/title/tt0379786/>
+### [Avatar Aang: The Last Airbender](https://www.imdb.com/title/tt18259538/)
 
-### Project Hail Mary
+### [Swapped](https://www.imdb.com/title/tt29552248/)
 
-- <https://www.imdb.com/title/tt12042730/>
+### [Hoppers](https://www.imdb.com/title/tt26443616/)
 
-### Avatar: Fire and Ash
+### [Masters of the Universe](https://www.imdb.com/title/tt0427340/)
 
-- <https://www.imdb.com/title/tt1757678/>
+### [Supergirl](https://www.imdb.com/title/tt8814476/)
 
-### Protector
+### [Coyote vs. Acme](https://www.imdb.com/title/tt1756855/)
 
-- <https://www.imdb.com/title/tt34471850/>
+### [The Mandalorian and Grogu](https://www.imdb.com/title/tt30825738/)
 
-### Zootopia 2
+### [Spider-Man: Brand New Day](https://www.imdb.com/title/tt22084616/)
 
-- <https://www.imdb.com/title/tt26443597/>
+### [The Odyssey](https://www.imdb.com/title/tt33764258/)
 
-### Avatar Aang: The Last Airbender
+### [Wildwood](https://www.imdb.com/title/tt2056785/)
 
-- <https://www.imdb.com/title/tt18259538/>
+### [Klara and the Sun](https://www.imdb.com/title/tt14371256/)
 
-### Swapped
+### [Dune: Part Three](https://www.imdb.com/title/tt31378509/)
 
-- <https://www.imdb.com/title/tt29552248/>
-
-### Hoppers
-
-- <https://www.imdb.com/title/tt26443616/>
-
-### Masters of the Universe
-
-- <https://www.imdb.com/title/tt0427340/>
-
-### Supergirl
-
-- <https://www.imdb.com/title/tt8814476/>
-
-### Coyote vs. Acme
-
-- <https://www.imdb.com/title/tt1756855/>
-
-### The Mandalorian and Grogu
-
-- <https://www.imdb.com/title/tt30825738/>
-
-### Spider-Man: Brand New Day
-
-- <https://www.imdb.com/title/tt22084616/>
-
-### The Odyssey
-
-- <https://www.imdb.com/title/tt33764258/>
-
-### Wildwood
-
-- <https://www.imdb.com/title/tt2056785/>
-
-### Klara and the Sun
-
-- <https://www.imdb.com/title/tt14371256/>
-
-### Dune: Part Three
-
-- <https://www.imdb.com/title/tt31378509/>
-
-### Ray Gunn
-
-- <https://www.imdb.com/title/tt18270542/>
+### [Ray Gunn](https://www.imdb.com/title/tt18270542/)
 
 ## TV
 
-### Bluey Minisodes
+### [Bluey Minisodes](https://www.imdb.com/title/tt32328599/)
 
-- <https://www.imdb.com/title/tt32328599/>
 - Stopped at S01E13
 
-### Tomb Raider: The Legend of Lara Croft
+### [Tomb Raider: The Legend of Lara Croft](https://www.imdb.com/title/tt13930822/)
 
-- <https://www.imdb.com/title/tt13930822/>
 - Stopped at S02E01
 
-### The Copenhagen Test
+### [The Copenhagen Test](https://www.imdb.com/title/tt31314791/)
 
-- <https://www.imdb.com/title/tt31314791/>
+### [Percy Jackson and the Olympians](https://www.imdb.com/title/tt12324366/)
 
-### Percy Jackson and the Olympians
-
-- <https://www.imdb.com/title/tt12324366/>
 - Stopped at S02E05
 
-### Talamasca: The Secret Order
+### [Talamasca: The Secret Order](https://www.imdb.com/title/tt32596156/)
 
-- <https://www.imdb.com/title/tt32596156/>
+### [Task](https://www.imdb.com/title/tt28013708/)
 
-### Task
+### [Bob's Burgers](https://www.imdb.com/title/tt1561755/)
 
-- <https://www.imdb.com/title/tt28013708/>
+### [Fallout](https://www.imdb.com/title/tt12637874/)
 
-### Bob's Burgers
+### [Sentenced to Be a Hero](https://www.imdb.com/title/tt32536168/)
 
-- <https://www.imdb.com/title/tt1561755/>
+### [The Pitt](https://www.imdb.com/title/tt31938062/)
 
-### Fallout
+### [Robin Hood](https://www.imdb.com/title/tt33484460/)
 
-- <https://www.imdb.com/title/tt12637874/>
-
-### Sentenced to Be a Hero
-
-- <https://www.imdb.com/title/tt32536168/>
-
-### The Pitt
-
-- <https://www.imdb.com/title/tt31938062/>
-
-### Robin Hood
-
-- <https://www.imdb.com/title/tt33484460/>
 - Stopped at S01E02
 
-### WondLa
+### [WondLa](https://www.imdb.com/title/tt14076044/)
 
-- <https://www.imdb.com/title/tt14076044/>
+### [Star Trek: Starfleet Academy](https://www.imdb.com/title/tt8622160/)
 
-### Star Trek: Starfleet Academy
+### [Frieren: Beyond Journey's End](https://www.imdb.com/title/tt22248376/)
 
-- <https://www.imdb.com/title/tt8622160/>
+### [A Knight of the Seven Kingdoms](https://www.imdb.com/title/tt27497448/)
 
-### Frieren: Beyond Journey's End
+### [PONIES](https://www.imdb.com/title/tt33270420/)
 
-- <https://www.imdb.com/title/tt22248376/>
+### [Steal](https://www.imdb.com/title/tt32499731/)
 
-### A Knight of the Seven Kingdoms
+### [The Pendragon Cycle: Rise of the Merlin](https://www.imdb.com/title/tt23734948/)
 
-- <https://www.imdb.com/title/tt27497448/>
-
-### PONIES
-
-- <https://www.imdb.com/title/tt33270420/>
-
-### Steal
-
-- <https://www.imdb.com/title/tt32499731/>
-
-### The Pendragon Cycle: Rise of the Merlin
-
-- <https://www.imdb.com/title/tt23734948/>
 - Stopped at S01E01
 
-### The Daily Show
+### [The Daily Show](https://www.imdb.com/title/tt0115147/)
 
-- <https://www.imdb.com/title/tt0115147/>
+### [Wonder Man](https://www.imdb.com/title/tt21066182/)
 
-### Wonder Man
+### [Last Week Tonight with John Oliver](https://www.imdb.com/title/tt3530232/)
 
-- <https://www.imdb.com/title/tt21066182/>
+### [Paradise](https://www.imdb.com/title/tt27444205/)
 
-### Last Week Tonight with John Oliver
+### [ONE PIECE](https://www.imdb.com/title/tt11737520/)
 
-- <https://www.imdb.com/title/tt3530232/>
+### [Strip Law](https://www.imdb.com/title/tt37937030/)
 
-### Paradise
-
-- <https://www.imdb.com/title/tt27444205/>
-
-### ONE PIECE
-
-- <https://www.imdb.com/title/tt11737520/>
-
-### Strip Law
-
-- <https://www.imdb.com/title/tt37937030/>
 - Stopped at S01E01
 
-### Firefly
+### [Firefly](https://www.imdb.com/title/tt0303461/)
 
-- <https://www.imdb.com/title/tt0303461/>
+### [The Dinosaurs](https://www.imdb.com/title/tt32493765/)
 
-### The Dinosaurs
+### [Invincible](https://www.imdb.com/title/tt6741278/)
 
-- <https://www.imdb.com/title/tt32493765/>
+### [Rooster Fighter](https://www.imdb.com/title/tt33086804/)
 
-### Invincible
-
-- <https://www.imdb.com/title/tt6741278/>
-
-### Rooster Fighter
-
-- <https://www.imdb.com/title/tt33086804/>
 - Stopped at S01E01
 
-### For All Mankind
+### [For All Mankind](https://www.imdb.com/title/tt7772588/)
 
-- <https://www.imdb.com/title/tt7772588/>
+### [Daredevil: Born Again](https://www.imdb.com/title/tt18923754/)
 
-### Daredevil: Born Again
+### [The Beginning After the End](https://www.imdb.com/title/tt34119820/)
 
-- <https://www.imdb.com/title/tt18923754/>
+### [Star Wars: Maul - Shadow Lord](https://www.imdb.com/title/tt36594331/)
 
-### The Beginning After the End
+### [The Boys](https://www.imdb.com/title/tt1190634/)
 
-- <https://www.imdb.com/title/tt34119820/>
+### [Euphoria](https://www.imdb.com/title/tt8772296/)
 
-### Star Wars: Maul - Shadow Lord
+### [Margo's Got Money Troubles](https://www.imdb.com/title/tt31137273/)
 
-- <https://www.imdb.com/title/tt36594331/>
+### [Good Omens](https://www.imdb.com/title/tt1869454/)
 
-### The Boys
+### [That Time I Got Reincarnated as a Slime](https://www.imdb.com/title/tt9054364/)
 
-- <https://www.imdb.com/title/tt1190634/>
+### [Citadel](https://www.imdb.com/title/tt9794044/)
 
-### Euphoria
-
-- <https://www.imdb.com/title/tt8772296/>
-
-### Margo's Got Money Troubles
-
-- <https://www.imdb.com/title/tt31137273/>
-
-### Good Omens
-
-- <https://www.imdb.com/title/tt1869454/>
-
-### That Time I Got Reincarnated as a Slime
-
-- <https://www.imdb.com/title/tt9054364/>
-
-### Citadel
-
-- <https://www.imdb.com/title/tt9794044/>
 - Stopped at S02E02
 
-### Maximum Pleasure Guaranteed
+### [Maximum Pleasure Guaranteed](https://www.imdb.com/title/tt35946742/)
 
-- <https://www.imdb.com/title/tt35946742/>
 - Stopped at S01E07
 
-### Star Trek: Deep Space Nine
+### [Star Trek: Deep Space Nine](https://www.imdb.com/title/tt0106145/)
 
-- <https://www.imdb.com/title/tt0106145/>
+### [Spider-Noir](https://www.imdb.com/title/tt30460310/)
 
-### Spider-Noir
+### [Star City](https://www.imdb.com/title/tt32140872/)
 
-- <https://www.imdb.com/title/tt30460310/>
+### [Witch Hat Atelier](https://www.imdb.com/title/tt32550889/)
 
-### Star City
-
-- <https://www.imdb.com/title/tt32140872/>
-
-### Witch Hat Atelier
-
-- <https://www.imdb.com/title/tt32550889/>
 - Stopped at S01E01
 
-### House of the Dragon
+### [House of the Dragon](https://www.imdb.com/title/tt11198330/)
 
-- <https://www.imdb.com/title/tt11198330/>
+### [Avatar: The Last Airbender](https://www.imdb.com/title/tt9018736/)
 
-### Avatar: The Last Airbender
+### [X-Men '97](https://www.imdb.com/title/tt16026746/)
 
-- <https://www.imdb.com/title/tt9018736/>
+### [Silo](https://www.imdb.com/title/tt14688458/)
 
-### X-Men '97
+### [Chainsmoker Cat](https://www.imdb.com/title/tt39551330/)
 
-- <https://www.imdb.com/title/tt16026746/>
-
-### Silo
-
-- <https://www.imdb.com/title/tt14688458/>
-
-### Chainsmoker Cat
-
-- <https://www.imdb.com/title/tt39551330/>
 - Stopped at S01E04
 
-### The Ghost in the Shell
+### [The Ghost in the Shell](https://www.imdb.com/title/tt36517689/)
 
-- <https://www.imdb.com/title/tt36517689/>
+### [Futurama](https://www.imdb.com/title/tt0149460/)
 
-### Futurama
+### [Star Trek: Strange New Worlds](https://www.imdb.com/title/tt12327578/)
 
-- <https://www.imdb.com/title/tt0149460/>
+### [Lucky](https://www.imdb.com/title/tt34866681/)
 
-### Star Trek: Strange New Worlds
+### [Ted Lasso](https://www.imdb.com/title/tt10986410/)
 
-- <https://www.imdb.com/title/tt12327578/>
+### [Stuart Fails to Save the Universe](https://www.imdb.com/title/tt27497393/)
 
-### Lucky
+### [Lanterns](https://www.imdb.com/title/tt26545992/)
 
-- <https://www.imdb.com/title/tt34866681/>
+### [Furious](https://www.imdb.com/title/tt36303968/)
 
-### Ted Lasso
+### [Kaiju No. 8](https://www.imdb.com/title/tt21975436/)
 
-- <https://www.imdb.com/title/tt10986410/>
+### [MobLand](https://www.imdb.com/title/tt31510819/)
 
-### Stuart Fails to Save the Universe
+### [WAR](https://www.imdb.com/title/tt37972251/)
 
-- <https://www.imdb.com/title/tt27497393/>
-
-### Lanterns
-
-- <https://www.imdb.com/title/tt26545992/>
-
-### Furious
-
-- <https://www.imdb.com/title/tt36303968/>
-
-### Kaiju No. 8
-
-- <https://www.imdb.com/title/tt21975436/>
-
-### MobLand
-
-- <https://www.imdb.com/title/tt31510819/>
-
-### WAR
-
-- <https://www.imdb.com/title/tt37972251/>
 - Stopped at S01E01
 
-### My Adventures with Superman
+### [My Adventures with Superman](https://www.imdb.com/title/tt14681924/)
 
-- <https://www.imdb.com/title/tt14681924/>
+### [Avatar: Seven Havens](https://www.imdb.com/title/tt35854736/)
 
-### Avatar: Seven Havens
+### [American Hostage](https://www.imdb.com/title/tt30051064/)
 
-- <https://www.imdb.com/title/tt35854736/>
+### [Knights of Guinevere](https://www.imdb.com/title/tt35459966/)
 
-### American Hostage
+### [Star Wars: Visions Presents - The Ninth Jedi](https://www.imdb.com/title/tt43337681/)
 
-- <https://www.imdb.com/title/tt30051064/>
+### [Helluva Boss](https://www.imdb.com/title/tt10691770/)
 
-### Knights of Guinevere
+### [Tulsa King](https://www.imdb.com/title/tt16358384/)
 
-- <https://www.imdb.com/title/tt35459966/>
+### [VisionQuest](https://www.imdb.com/title/tt23112594/)
 
-### Star Wars: Visions Presents - The Ninth Jedi
-
-- <https://www.imdb.com/title/tt43337681/>
-
-### Helluva Boss
-
-- <https://www.imdb.com/title/tt10691770/>
-
-### Tulsa King
-
-- <https://www.imdb.com/title/tt16358384/>
-
-### VisionQuest
-
-- <https://www.imdb.com/title/tt23112594/>
 - Stopped at S01E07
 
-### Cyberpunk: Edgerunners
+### [Cyberpunk: Edgerunners](https://www.imdb.com/title/tt12590266/)
 
-- <https://www.imdb.com/title/tt12590266/>
+### [Dexter: Resurrection](https://www.imdb.com/title/tt33043892/)
 
-### Dexter: Resurrection
-
-- <https://www.imdb.com/title/tt33043892/>
 - Stopped at S02E01
 
-### Bass X Machina
+### [Bass X Machina](https://www.imdb.com/title/tt39957390/)
 
-- <https://www.imdb.com/title/tt39957390/>
+### [The Lord of the Rings: The Rings of Power](https://www.imdb.com/title/tt7631058/)
 
-### The Lord of the Rings: The Rings of Power
+### [Blade Runner 2099](https://www.imdb.com/title/tt18224594/)
 
-- <https://www.imdb.com/title/tt7631058/>
+### [Frisco King](https://www.imdb.com/title/tt37196475/)
 
-### Blade Runner 2099
+### [The Institute](https://www.imdb.com/title/tt10946316/)
 
-- <https://www.imdb.com/title/tt18224594/>
+### [The Brilliant Healer's New Life in the Shadows](https://www.imdb.com/title/tt32524709/)
 
-### Frisco King
-
-- <https://www.imdb.com/title/tt37196475/>
-
-### The Institute
-
-- <https://www.imdb.com/title/tt10946316/>
-
-### The Brilliant Healer's New Life in the Shadows
-
-- <https://www.imdb.com/title/tt32524709/>
-
-### Blue Eye Samurai
-
-- <https://www.imdb.com/title/tt13309742/>
+### [Blue Eye Samurai](https://www.imdb.com/title/tt13309742/)
 
 ## Music
 
-### Scene Queen
+### Artists
 
-- <https://tidal.com/artist/scene-queen/24471014>
+#### 1. [Scene Queen](https://tidal.com/artist/scene-queen/24471014)
+
 - Top albums:
   - [Bimbocore](https://tidal.com/album/224526060)
     - Pink Rover
@@ -502,65 +289,60 @@ Toc = true
 - Top tracks:
   - 18+
 
-### Delilah Bon
+#### 2. [Delilah Bon](https://tidal.com/artist/delilah-bon/19963293)
 
-- <https://tidal.com/artist/delilah-bon/19963293>
 - Top tracks:
   - Dead Men Don't Rape
   - I Wish A Bitch Would
   - I Don't Listen To You
   - WITCH (with ALT BLK ERA)
 
-### Ashnikko
+#### 3. [Ashnikko](https://tidal.com/artist/ashnikko/6266364)
 
-- <https://tidal.com/artist/ashnikko/6266364>
 - Top albums:
   - [WEEDKILLER](https://tidal.com/album/310344200)
     - You Make Me Sick!
     - Cheerleader
-- Top tracks:
-  - Invitation (with Kodie Shane)
-  - Slumber Party (with Princess Nokia)
+  - [Unlikeable](https://tidal.com/album/99120416)
+    - Invitation (with Kodie Shane)
+  - [DEMIDEVIL](https://tidal.com/album/151801773)
+    - Slumber Party (with Princess Nokia)
 
-### ZAND
+#### 4. [ZAND](https://tidal.com/artist/zand/9576359)
 
-- <https://tidal.com/artist/zand/9576359>
 - Top tracks:
   - Slut Money
   - Religion (with Shurk)
   - Boys Like U
   - I Spit On Your Grave
 
-### Chrissy Chlapecka
+#### 5. [Chrissy Chlapecka](https://tidal.com/artist/chrissy-chlapecka/23283119)
 
-- <https://tidal.com/artist/chrissy-chlapecka/23283119>
 - Top tracks:
   - I'm So Hot
   - Alpha
 
-### KiNG MALA
+#### 6. [KiNG MALA](https://tidal.com/artist/king-mala/17141034)
 
-- <https://tidal.com/artist/king-mala/17141034>
+- Top albums:
+  - [honey catching season](https://tidal.com/album/249405364)
+    - cult leader
 - Top tracks:
-  - cult leader
   - she calls me daddy
 
-### Vana
+#### 7. [Vana](https://tidal.com/artist/vana/3894846)
 
-- <https://tidal.com/artist/vana/3894846>
 - Top tracks:
   - BEG!
 
-### Sophie Hunter
+#### 8. [Sophie Hunter](https://tidal.com/artist/sophie-hunter/4019659)
 
-- <https://tidal.com/artist/sophie-hunter/4019659>
 - Top tracks:
   - CVNT
   - fight!
 
-### Lil Mariko
+#### 9. [Lil Mariko](https://tidal.com/artist/lil-mariko/17723420)
 
-- <https://tidal.com/artist/lil-mariko/17723420>
 - Top albums:
   - [Lil Mariko](https://tidal.com/album/449265359)
     - Don't Touch
@@ -568,73 +350,99 @@ Toc = true
 - Top tracks:
   - SIMP (with Full Tac and Rico Nasty)
 
-### COBRAH
+#### 10. [COBRAH](https://tidal.com/artist/cobrah/5723004)
 
-- <https://tidal.com/artist/cobrah/5723004>
 - Top tracks:
   - BRAND NEW BITCH
 
-### Poppy
+#### 11. [Poppy](https://tidal.com/artist/poppy/9158616)
 
-- <https://tidal.com/artist/poppy/9158616>
 - Top albums:
   - [Am I A Girl?](https://tidal.com/album/97034811)
     - Girls In Bikinis
 
-### Kim Petras
+#### 12. [Kim Petras](https://tidal.com/artist/kim-petras/8979025)
 
-- <https://tidal.com/artist/kim-petras/8979025>
 - Top albums:
   - [Slut Pop](https://tidal.com/album/215278311)
     - Treat Me Like A Slut
     - XXX
 
-### Banshee
+#### 13. [Banshee](https://tidal.com/artist/banshee/84513378)
 
-- <https://tidal.com/artist/banshee/84513378>
 - Top albums:
   - [FAIRY PHONK](https://tidal.com/album/254721742)
     - KILL ALL PREDATORS (feat. Zand)
 
-### FKA Rayne
+#### 14. [FKA Rayne](https://tidal.com/artist/fka-rayne/29567548)
 
-- <https://tidal.com/artist/fka-rayne/29567548>
 - Top tracks:
   - WOOF
 
-### GIRLI
+#### 15. [GIRLI](https://tidal.com/artist/girli/7729206)
 
-- <https://tidal.com/artist/girli/7729206>
 - Top tracks:
   - More Than a Friend
 
-### DeathbyRomy
+#### 16. [DeathbyRomy](https://tidal.com/artist/deathbyromy/9005734)
 
-- <https://tidal.com/artist/deathbyromy/9005734>
 - Top albums:
   - [Songs For My Funeral](https://tidal.com/album/194201927)
     - I Feel Like A God
 
-### DEZI
+#### 17. [DEZI](https://tidal.com/artist/dezi/30478528)
 
-- <https://tidal.com/artist/dezi/30478528>
 - Top tracks:
   - Venus in Gemini
   - Witch Hunt (with Chandler Leighton)
 
-### Slayyyter
+#### 18. [Slayyyter](https://tidal.com/artist/slayyyter/10203583)
 
-- <https://tidal.com/artist/slayyyter/10203583>
 - Top tracks:
   - HATEFUCK (with Pussy Riot)
   - Daddy AF
 
-### Baybe
+#### 19. [Baybe](https://tidal.com/artist/baybe/6468090)
 
-- <https://tidal.com/artist/baybe/6468090>
+- Top albums:
+  - [Father, Son, Holy Ghost](https://tidal.com/album/283841855)
+    - Father, Son, Holy Ghost
+
+#### 20. [Charli xcx](https://tidal.com/artist/charli-xcx/4542094)
+
+### Albums
+
+#### 1. [Juno Goes to the Big House, by Sorry Mom](https://tidal.com/album/181387902)
+
 - Top tracks:
-  - Father, Son, Holy Ghost
+  - I Fucked Yr Mom
 
-### Charli xcx
+#### 2. [The Rise and Fall of a Midwest Princess, by Chappell Roan](https://tidal.com/album/316390638)
 
-- <https://tidal.com/artist/charli-xcx/4542094>
+#### 3. [Rituals On The Bank Of A Familiar River, by Kiki Rockwell](https://tidal.com/album/297810959)
+
+- Top tracks:
+  - Burn Your Village
+
+#### 4. [Queen Elizabitch, by cupcakKe](https://tidal.com/album/72126896)
+
+- Top tracks:
+  - CPR
+
+### Tracks
+
+#### 1. [EAT SPIT!, by Slush Puppy and Royal & the Serpent](https://tidal.com/album/191259902)
+
+#### 2. [AMERICAN HORROR SHOW, by SNOW WIFE](https://tidal.com/album/297810272)
+
+#### 3. [Like Me, by Chase Icon](https://tidal.com/album/212270651)
+
+#### 4. [Lights Out, by bludnymph](https://tidal.com/album/264657940)
+
+#### 5. [Little Girl Gone, by CHINCHILLA](https://tidal.com/album/285810062)
+
+#### 6. [People I Don't Like, by UPSAHL](https://tidal.com/album/147783601)
+
+#### 7. [Devil I Know, by Allie X](https://tidal.com/album/246252782)
+
+#### 8. [IT GIRL, by Aliyah's Interlude](https://tidal.com/album/335503801)
