@@ -170,73 +170,128 @@ Toc = true
 
 ## TV
 
-### The Pitt
+### Bluey Minisodes
 
-- <https://www.imdb.com/title/tt31938062/>
+- <https://www.imdb.com/title/tt32328599/>
+- Stopped at S01E13
+
+### Tomb Raider: The Legend of Lara Croft
+
+- <https://www.imdb.com/title/tt13930822/>
+- Stopped at S02E01
 
 ### The Copenhagen Test
 
 - <https://www.imdb.com/title/tt31314791/>
 
-### Star Trek: Starfleet Academy
+### Percy Jackson and the Olympians
 
-- <https://www.imdb.com/title/tt8622160/>
+- <https://www.imdb.com/title/tt12324366/>
+- Stopped at S02E05
+
+### Talamasca: The Secret Order
+
+- <https://www.imdb.com/title/tt32596156/>
 
 ### Task
 
 - <https://www.imdb.com/title/tt28013708/>
 
-### PONIES
+### Bob's Burgers
 
-- <https://www.imdb.com/title/tt33270420/>
-
-### WondLa
-
-- <https://www.imdb.com/title/tt14076044/>
-
-### Bluey Minisodes
-
-- <https://www.imdb.com/title/tt32328599/>
-
-### Wonder Man
-
-- <https://www.imdb.com/title/tt21066182/>
-
-### Sentenced to Be a Hero
-
-- <https://www.imdb.com/title/tt32536168/>
-
-### A Knight of the Seven Kingdoms
-
-- <https://www.imdb.com/title/tt27497448/>
-
-### Steal
-
-- <https://www.imdb.com/title/tt32499731/>
-
-### Paradise
-
-- <https://www.imdb.com/title/tt27444205/>
+- <https://www.imdb.com/title/tt1561755/>
 
 ### Fallout
 
 - <https://www.imdb.com/title/tt12637874/>
 
-### Invincible
+### Sentenced to Be a Hero
 
-- <https://www.imdb.com/title/tt6741278/>
+- <https://www.imdb.com/title/tt32536168/>
+
+### The Pitt
+
+- <https://www.imdb.com/title/tt31938062/>
+
+### Robin Hood
+
+- <https://www.imdb.com/title/tt33484460/>
+- Stopped at S01E02
+
+### WondLa
+
+- <https://www.imdb.com/title/tt14076044/>
+
+### Star Trek: Starfleet Academy
+
+- <https://www.imdb.com/title/tt8622160/>
+
+### Frieren: Beyond Journey's End
+
+- <https://www.imdb.com/title/tt22248376/>
+
+### A Knight of the Seven Kingdoms
+
+- <https://www.imdb.com/title/tt27497448/>
+
+### PONIES
+
+- <https://www.imdb.com/title/tt33270420/>
+
+### Steal
+
+- <https://www.imdb.com/title/tt32499731/>
+
+### The Pendragon Cycle: Rise of the Merlin
+
+- <https://www.imdb.com/title/tt23734948/>
+- Stopped at S01E01
+
+### The Daily Show
+
+- <https://www.imdb.com/title/tt0115147/>
+
+### Wonder Man
+
+- <https://www.imdb.com/title/tt21066182/>
 
 ### Last Week Tonight with John Oliver
 
 - <https://www.imdb.com/title/tt3530232/>
 
+### Paradise
+
+- <https://www.imdb.com/title/tt27444205/>
+
+### ONE PIECE
+
+- <https://www.imdb.com/title/tt11737520/>
+
+### Strip Law
+
+- <https://www.imdb.com/title/tt37937030/>
+- Stopped at S01E01
+
 ### Firefly
 
 - <https://www.imdb.com/title/tt0303461/>
 
-### Frieren: Beyond Journey's End
+### The Dinosaurs
 
-- <https://www.imdb.com/title/tt22248376/>
+- <https://www.imdb.com/title/tt32493765/>
+
+### Invincible
+
+- <https://www.imdb.com/title/tt6741278/>
+
+### Rooster Fighter
+
+- <https://www.imdb.com/title/tt33086804/>
+- Stopped at S01E01
+
+### For All Mankind
+
+- <https://www.imdb.com/title/tt7772588/>
 
 ### Daredevil: Born Again
 
@@ -246,33 +301,43 @@ Toc = true
 
 - <https://www.imdb.com/title/tt34119820/>
 
-### For All Mankind
+### Star Wars: Maul - Shadow Lord
 
-- <https://www.imdb.com/title/tt7772588/>
+- <https://www.imdb.com/title/tt36594331/>
 
 ### The Boys
 
 - <https://www.imdb.com/title/tt1190634/>
 
-### ONE PIECE
+### Euphoria
 
-- <https://www.imdb.com/title/tt11737520/>
-
-### Star Wars: Maul - Shadow Lord
-
-- <https://www.imdb.com/title/tt36594331/>
-
-### Bob's Burgers
-
-- <https://www.imdb.com/title/tt1561755/>
+- <https://www.imdb.com/title/tt8772296/>
 
 ### Margo's Got Money Troubles
 
 - <https://www.imdb.com/title/tt31137273/>
 
-### Euphoria
+### Good Omens
 
-- <https://www.imdb.com/title/tt8772296/>
+- <https://www.imdb.com/title/tt1869454/>
+
+### That Time I Got Reincarnated as a Slime
+
+- <https://www.imdb.com/title/tt9054364/>
+
+### Citadel
+
+- <https://www.imdb.com/title/tt9794044/>
+- Stopped at S02E02
+
+### Maximum Pleasure Guaranteed
+
+- <https://www.imdb.com/title/tt35946742/>
+- Stopped at S01E07
+
+### Star Trek: Deep Space Nine
+
+- <https://www.imdb.com/title/tt0106145/>
 
 ### Spider-Noir
 
@@ -282,97 +347,118 @@ Toc = true
 
 - <https://www.imdb.com/title/tt32140872/>
 
-### Avatar: The Last Airbender
+### Witch Hat Atelier
 
-- <https://www.imdb.com/title/tt9018736/>
-
-### That Time I Got Reincarnated as a Slime
-
-- <https://www.imdb.com/title/tt9054364/>
-
-### Chainsmoker Cat
-
-- <https://www.imdb.com/title/tt39551330/>
-
-### The Ghost in the Shell
-
-- <https://www.imdb.com/title/tt36517689/>
+- <https://www.imdb.com/title/tt32550889/>
+- Stopped at S01E01
 
 ### House of the Dragon
 
 - <https://www.imdb.com/title/tt11198330/>
 
-### Silo
+### Avatar: The Last Airbender
 
-- <https://www.imdb.com/title/tt14688458/>
+- <https://www.imdb.com/title/tt9018736/>
 
 ### X-Men '97
 
 - <https://www.imdb.com/title/tt16026746/>
 
-### Ted Lasso
+### Silo
 
-- <https://www.imdb.com/title/tt10986410/>
+- <https://www.imdb.com/title/tt14688458/>
 
-### Star Trek: Strange New Worlds
+### Chainsmoker Cat
 
-- <https://www.imdb.com/title/tt12327578/>
+- <https://www.imdb.com/title/tt39551330/>
+- Stopped at S01E04
 
-### Stuart Fails to Save the Universe
+### The Ghost in the Shell
 
-- <https://www.imdb.com/title/tt27497393/>
-
-### Lucky
-
-- <https://www.imdb.com/title/tt34866681/>
+- <https://www.imdb.com/title/tt36517689/>
 
 ### Futurama
 
 - <https://www.imdb.com/title/tt0149460/>
 
-### Furious
+### Star Trek: Strange New Worlds
 
-- <https://www.imdb.com/title/tt36303968/>
+- <https://www.imdb.com/title/tt12327578/>
+
+### Lucky
+
+- <https://www.imdb.com/title/tt34866681/>
+
+### Ted Lasso
+
+- <https://www.imdb.com/title/tt10986410/>
+
+### Stuart Fails to Save the Universe
+
+- <https://www.imdb.com/title/tt27497393/>
 
 ### Lanterns
 
 - <https://www.imdb.com/title/tt26545992/>
 
-### VisionQuest
+### Furious
 
-- <https://www.imdb.com/title/tt23112594/>
+- <https://www.imdb.com/title/tt36303968/>
 
-### Helluva Boss
+### Kaiju No. 8
 
-- <https://www.imdb.com/title/tt10691770/>
-
-### American Hostage
-
-- <https://www.imdb.com/title/tt30051064/>
-
-### Star Wars: Visions Presents - The Ninth Jedi
-
-- <https://www.imdb.com/title/tt43337681/>
-
-### Avatar: Seven Havens
-
-- <https://www.imdb.com/title/tt35854736/>
-
-### My Adventures with Superman
-
-- <https://www.imdb.com/title/tt14681924/>
+- <https://www.imdb.com/title/tt21975436/>
 
 ### MobLand
 
 - <https://www.imdb.com/title/tt31510819/>
 
+### WAR
+
+- <https://www.imdb.com/title/tt37972251/>
+- Stopped at S01E01
+
+### My Adventures with Superman
+
+- <https://www.imdb.com/title/tt14681924/>
+
+### Avatar: Seven Havens
+
+- <https://www.imdb.com/title/tt35854736/>
+
+### American Hostage
+
+- <https://www.imdb.com/title/tt30051064/>
+
+### Knights of Guinevere
+
+- <https://www.imdb.com/title/tt35459966/>
+
+### Star Wars: Visions Presents - The Ninth Jedi
+
+- <https://www.imdb.com/title/tt43337681/>
+
+### Helluva Boss
+
+- <https://www.imdb.com/title/tt10691770/>
+
 ### Tulsa King
 
 - <https://www.imdb.com/title/tt16358384/>
 
-### Blade Runner 2099
+### VisionQuest
 
-- <https://www.imdb.com/title/tt18224594/>
+- <https://www.imdb.com/title/tt23112594/>
+- Stopped at S01E07
+
+### Cyberpunk: Edgerunners
+
+- <https://www.imdb.com/title/tt12590266/>
+
+### Dexter: Resurrection
+
+- <https://www.imdb.com/title/tt33043892/>
+- Stopped at S02E01
 
 ### Bass X Machina
 
@@ -382,17 +468,13 @@ Toc = true
 
 - <https://www.imdb.com/title/tt7631058/>
 
+### Blade Runner 2099
+
+- <https://www.imdb.com/title/tt18224594/>
+
 ### Frisco King
 
 - <https://www.imdb.com/title/tt37196475/>
-
-### Blue Eye Samurai
-
-- <https://www.imdb.com/title/tt13309742/>
-
-### Cyberpunk: Edgerunners
-
-- <https://www.imdb.com/title/tt12590266/>
 
 ### The Institute
 
@@ -401,6 +483,10 @@ Toc = true
 ### The Brilliant Healer's New Life in the Shadows
 
 - <https://www.imdb.com/title/tt32524709/>
+
+### Blue Eye Samurai
+
+- <https://www.imdb.com/title/tt13309742/>
 
 ## Music
 
