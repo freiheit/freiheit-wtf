@@ -495,6 +495,8 @@ Toc = true
 - <https://tidal.com/artist/scene-queen/24471014>
 - Top tracks:
   - Pink Rover
+  - Pink Panther
+  - 18+
 
 ### ZAND
 
@@ -503,18 +505,27 @@ Toc = true
   - Slut Money
   - Religion (with Shurk)
   - Boys Like U
+  - I Spit On Your Grave
 
 ### Delilah Bon
 
 - <https://tidal.com/artist/delilah-bon/19963293>
+- Top tracks:
+  - Dead Men Don't Rape
+  - I Wish A Bitch Would
+  - WITCH (with ALT BLK ERA)
 
 ### Ashnikko
 
 - <https://tidal.com/artist/ashnikko/6266364>
+- Top tracks:
+  - You Make Me Sick!
 
 ### Lil Mariko
 
 - <https://tidal.com/artist/lil-mariko/17723420>
+- Top tracks:
+  - SIMP (with Full Tac and Rico Nasty)
 
 ### KiNG MALA
 
@@ -528,6 +539,26 @@ Toc = true
 - Top tracks:
   - I'm So Hot
 
+### I Feel Like A God, by DeathbyRomy
+
+- <https://tidal.com/album/194201927>
+
 ### Venus in Gemini, by DEZI
 
-- <https://tidal.com/album/venus-in-gemini/518420544>
+- <https://tidal.com/album/518420544>
+
+### CVNT, by Sophie Hunter
+
+- <https://tidal.com/album/346757898>
+
+### Girls In Bikinis, by Poppy
+
+- <https://tidal.com/album/97034811>
+
+### BRAND NEW BITCH, by COBRAH
+
+- <https://tidal.com/album/424901856>
+
+### BEG!, by Vana
+
+- <https://tidal.com/album/349557664>
