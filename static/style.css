@@ -26,14 +26,11 @@ h4, h5, h6 { font-size: 1.204rem; }
   color: color-mix(in srgb, var(--accent), var(--color) 65%);
 }
 
-/* Man-page layout: h2 at the left edge, h3 one step in, h4 and text two steps in */
-.post-content > div {
-  --step: 1.5rem;
-  padding-left: calc(2 * var(--step));
-}
+/* Outdent h2 two steps and h3 one step; two steps must fit .container's padding (40px, 20px on phones) */
+.post-content > div { --step: 0.5rem; }
 .post-content > div > h2 { margin-left: calc(-2 * var(--step)); }
 .post-content > div > h3 { margin-left: calc(-1 * var(--step)); }
 
 @media (max-width: 684px) {
-  .post-content > div { --step: 0.6rem; }
+  .post-content > div { --step: 0.125rem; }
 }
