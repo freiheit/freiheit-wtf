@@ -28,6 +28,13 @@ Tabletop Role-Playing Game that I play most thursday nights.
 Similar enough to D&D that I call it "D&D night" to less nerdy people, but
 different enough to be worth checking out as an alternative to D&D.
 
+In fact, because of playing 13th Age 2E, I:
+
+- Added support for 13th Age 2E to this dice-rolling bot:
+  <https://github.com/freiheit/MvKDiceBot>
+- Used google sheets to make a smart and dynamic character sheet:
+  <https://freiheit.wtf/2026/12/thing-i-did-gsheets-13th-age-2e-character-sheets/>
+
 ### [World of Warships](https://store.steampowered.com/app/552990/)
 
 I play this occasionally, when I want something a bit more relaxing and that I
