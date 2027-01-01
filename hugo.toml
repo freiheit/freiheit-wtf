@@ -12,7 +12,7 @@ pagination.pagerSize = 5
 
 sectionPagesMenu = 'main'
 
-theme = ['atom-template-for-hugo', 're-terminal']
+theme = 're-terminal'
 
 title = 'freiheit.wtf'
 
@@ -30,6 +30,16 @@ timeZone = 'America/Los_Angeles'
 
 [taxonomies]
   tag = 'tags'
+
+[mediaTypes.'application/atom+xml']
+  suffixes = ['xml']
+
+# template: layouts/_default/list.atom.xml
+[outputFormats.Atom]
+  mediaType = 'application/atom+xml'
+  baseName = 'index.atom'
+  rel = 'alternate'
+  noUgly = true
 
 [outputs]
   home = ['HTML', 'Atom', 'RSS']
@@ -51,6 +61,9 @@ timeZone = 'America/Los_Angeles'
 
   # if you set this to 0, only submenu trigger will be visible
   showMenuItems = 5
+
+  # theme default (true) makes h1-h3 the same size; sizes are in static/style.css
+  oneHeadingSize = false
 
   # show selector to switch language
   showLanguageSelector = false
