@@ -12,7 +12,7 @@ pagination.pagerSize = 5
 
 sectionPagesMenu = 'main'
 
-theme = ['atom-template-for-hugo', 're-terminal']
+theme = 're-terminal'
 
 title = 'freiheit.wtf'
 
@@ -30,6 +30,16 @@ timeZone = 'America/Los_Angeles'
 
 [taxonomies]
   tag = 'tags'
+
+[mediaTypes.'application/atom+xml']
+  suffixes = ['xml']
+
+# template: layouts/_default/list.atom.xml
+[outputFormats.Atom]
+  mediaType = 'application/atom+xml'
+  baseName = 'index.atom'
+  rel = 'alternate'
+  noUgly = true
 
 [outputs]
   home = ['HTML', 'Atom', 'RSS']
