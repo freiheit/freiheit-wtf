@@ -1,9 +1,9 @@
 +++
-date = '2026-12-31T13:00:00-08:00'
-draft = true
+date = '2026-12-31T18:00:00-08:00'
+draft = false
 title = "freiheit's Wrapped 2026"
 tags = ['books', 'games', 'movies', 'TV', 'music', 'media', 'entertainment']
-keywords = []
+keywords = ["Media", "Entertainment", "Books", "Games", "Movies", "TV", "Music"]
 description = "Books, Games, Movies, TV and Music for 2026"
 author = 'freiheit'
 readingTime = true
@@ -21,6 +21,12 @@ Latest in Wells' "Murderbot" series. I love the series overall, and enjoying
 this book so far.
 
 ## Games
+
+### [13th Age TTPRG, 2E](https://pelgranepress.com/product/13th-age-2e-slipcase-set/)
+
+Tabletop Role-Playing Game that I play most thursday nights.
+Similar enough to D&D that I call it "D&D night" to less nerdy people, but
+different enough to be worth checking out as an alternative to D&D.
 
 ### [World of Warships](https://store.steampowered.com/app/552990/)
 
