@@ -34,3 +34,7 @@ h4, h5, h6 { font-size: 1.204rem; }
 @media (max-width: 684px) {
   .post-content > div { --step: 0.125rem; }
 }
+
+/* Keep long URLs and post titles from making phones scroll sideways */
+.post-content { overflow-wrap: break-word; }
+.pagination__buttons .button { max-width: 100%; }
