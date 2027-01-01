@@ -52,6 +52,9 @@ timeZone = 'America/Los_Angeles'
   # if you set this to 0, only submenu trigger will be visible
   showMenuItems = 5
 
+  # theme default (true) makes h1-h3 the same size; sizes are in static/style.css
+  oneHeadingSize = false
+
   # show selector to switch language
   showLanguageSelector = false
 

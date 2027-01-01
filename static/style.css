@@ -1,0 +1,39 @@
+/* Loaded after the theme's CSS by layouts/partials/head.html */
+html:root { --accent: #4eee85; }
+
+h1, h2, h3, h4, h5, h6 { line-height: 1.3; }
+/* Even steps from 1rem body text to 2.1rem h1: each level is 2.1^(1/4) = 1.204x the one below */
+h1 { font-size: 2.1rem; }
+h2 { font-size: 1.744rem; }
+h3 { font-size: 1.449rem; }
+h4, h5, h6 { font-size: 1.204rem; }
+
+.post-content h2 {
+  margin: 3.5rem 0 1rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--accent);
+  /* headings fade from accent (h1) toward the text color; % = share of text color */
+  color: color-mix(in srgb, var(--accent), var(--color) 25%);
+}
+.post-content h3 {
+  margin: 2.25rem 0 0.5rem;
+  color: color-mix(in srgb, var(--accent), var(--color) 50%);
+}
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+  margin: 1.75rem 0 0.5rem;
+  color: color-mix(in srgb, var(--accent), var(--color) 65%);
+}
+
+/* Man-page layout: h2 at the left edge, h3 one step in, h4 and text two steps in */
+.post-content > div {
+  --step: 1.5rem;
+  padding-left: calc(2 * var(--step));
+}
+.post-content > div > h2 { margin-left: calc(-2 * var(--step)); }
+.post-content > div > h3 { margin-left: calc(-1 * var(--step)); }
+
+@media (max-width: 684px) {
+  .post-content > div { --step: 0.6rem; }
+}
